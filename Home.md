@@ -10,6 +10,7 @@ Esta aplicación permite crear listas de tareas que se pueden gestionar individu
 En los siguientes links se encuentra más información acerca de esta app así como el repositorio de la app:
 
 https://github.com/SecUSo/privacy-friendly-todo-list
+
 https://f-droid.org/packages/org.secuso.privacyfriendlytodolist/
 
 
